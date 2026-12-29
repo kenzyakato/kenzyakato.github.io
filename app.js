@@ -293,24 +293,12 @@
         <div class="hero-strip" aria-hidden="true"><ul class="wrap"><li>RECORDING SETUP</li><li>TIMELINE</li><li>GIMMICK</li><li>LIGHTING</li><li>VFX</li><li>RECORDING</li><li>RENDERING</li><li>TOOLS</li></ul></div>
       </section>
 
-      ${capSection()}
-
-      ${D.recent.length ? `<section class="sec" aria-labelledby="rc-h" style="border-top:0">
-        <div class="wrap">
-          <div class="sec-h">
-            <div><p class="kicker">RECENT SYSTEMS &amp; TOOLS</p><h2 class="h2" id="rc-h">${esc(T.recentH)}</h2>
-            <p class="rc-lead">${esc(P.capability)}</p></div>
-            <a class="more" href="#/recent">${esc(T.toList)}</a>
-          </div>
-          ${recentSection()}
-        </div>
-      </section>` : ""}
-
       <section class="sec showcase" aria-labelledby="sc-h">
         <div class="scan" aria-hidden="true"></div>
         <div class="wrap" style="position:relative;z-index:3">
           <div class="sec-h">
             <div><p class="kicker">SELECTED WORKS</p><h2 class="h2" id="sc-h">${esc(T.worksH)}</h2>
+            <p class="sc-num">${esc(T.scale[0][0])}${document.documentElement.lang === "en" ? ": " : "："}${esc(T.scale[0][1])}</p>
             <p class="rc-lead">${esc(T.worksNote)}</p></div>
             <a class="more" href="#/works">${esc(T.allWorks(D.works.length))}</a>
           </div>
@@ -323,6 +311,19 @@
           </div>
         </div>
       </section>
+
+      ${capSection()}
+
+      ${D.recent.length ? `<section class="sec" aria-labelledby="rc-h" style="border-top:0">
+        <div class="wrap">
+          <div class="sec-h">
+            <div><p class="kicker">RECENT SYSTEMS &amp; TOOLS</p><h2 class="h2" id="rc-h">${esc(T.recentH)}</h2>
+            <p class="rc-lead">${esc(P.capability)}</p></div>
+            <a class="more" href="#/recent">${esc(T.toList)}</a>
+          </div>
+          ${recentSection()}
+        </div>
+      </section>` : ""}
 
       <section class="sec" aria-labelledby="tech-h">
         <div class="wrap">
