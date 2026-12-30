@@ -589,7 +589,6 @@
 
   /* ---------- 委託・ご相談 ---------- */
   function viewCommission() {
-    const li = a => a.map(x => `<li>${esc(x)}</li>`).join("");
     return {
       title: docTitle(T.comH, P.handle), nav: "commission",
       html: `
@@ -603,9 +602,6 @@
       <div class="wrap com" style="padding-bottom:clamp(64px,8vw,112px)">
         <dl class="kv com-kv">
           <dt>${esc(T.comStatusK)}</dt><dd><span class="com-st"><span class="com-dot" aria-hidden="true"></span><span>${esc(T.comStatus)}</span></span></dd>
-          <dt>${esc(T.comMenuK)}</dt><dd><ul class="com-list">${li(T.comMenu)}</ul></dd>
-          <dt>${esc(T.comPriceK)}</dt><dd>${esc(T.comPrice)}</dd>
-          <dt>${esc(T.comHowK)}</dt><dd><ul class="com-list">${li(T.comHow)}</ul></dd>
           <dt>${esc(T.comContactK)}</dt><dd><a class="mail" href="mailto:${L.email}">${esc(L.email)}</a><p class="com-sub"><a href="${L.x}" target="_blank" rel="noopener">${esc(T.comViaX)}（@kenzyakato）↗</a></p></dd>
           <dt>${esc(T.comShopK)}</dt><dd><a href="${L.booth}" target="_blank" rel="noopener">${esc(T.comShop)} ↗</a></dd>
         </dl>
@@ -621,7 +617,7 @@
           <div class="sec-h">
             <div><p class="kicker">WHAT I CAN DO</p><h2 class="h2" id="cap-h">${esc(T.capH)}</h2>
             <p class="rc-lead">${esc(T.capNote)}</p></div>
-            <a class="more" href="#/commission">${esc(T.capMore)}</a>
+            <a class="more" href="#/about">${esc(T.capMore)}</a>
           </div>
           <ul class="cap-grid">${T.caps.map(([h, d, k]) => `<li><h3>${esc(h)}</h3><p>${esc(d)}</p><p class="cap-k">${k.map(x => `<span>${esc(x)}</span>`).join("")}</p></li>`).join("")}</ul>
           <h3 class="scl-h">${esc(T.scH)}</h3>

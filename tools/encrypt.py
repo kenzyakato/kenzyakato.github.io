@@ -1,5 +1,5 @@
 # 非公開作品の暗号化
-# 用法: python3 tools/encrypt.py <密码> vault.js private-plain.js
+# 用法: python3 tools/encrypt.py <密码> portfolio/vault.js private-plain.js
 # private-plain.js（window.SITE_PRIVATE = {...}）是明文，不要提交到仓库。
 import sys, os, json, base64, hashlib
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM

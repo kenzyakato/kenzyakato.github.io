@@ -1,76 +1,133 @@
 <!doctype html>
-<html lang="ja" data-motion="full">
+<html lang="en" data-motion="full">
 <head>
 <meta charset="utf-8">
+<script>/* links from when the portfolio lived here */ if (location.hash.startsWith("#/")) location.replace("portfolio/" + location.hash);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KenzyaKato（犬者カト）｜Unity・VTuber 技術制作</title>
-<meta name="description" content="KenzyaKato（犬者カト）のポートフォリオ。Unity・VTuber 技術制作。">
+<title>Kenzya Kato 犬者禍斗 | Official site</title>
+<meta name="description" content="Official site of Kenzya Kato (犬者禍斗), a werewolf VTuber making comedy videos in VRChat.">
+<link rel="icon" href="portfolio/assets/avatar.png">
+<link rel="canonical" href="https://kenzyakato.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kenzyakato.com/">
+<meta property="og:title" content="Kenzya Kato 犬者禍斗">
+<meta property="og:description" content="Fluent in memes, not English. A werewolf VTuber making comedy videos in VRChat.">
+<meta property="og:image" content="https://kenzyakato.com/official/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Dela+Gothic+One&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=23-first">
-<link rel="icon" href="assets/avatar.png">
+<link rel="stylesheet" href="portfolio/styles.css?v=24">
+<link rel="stylesheet" href="official/official.css?v=1">
 </head>
-<body>
-<button class="skip" type="button" id="skipBtn" data-i18n="skip">本文へスキップ</button>
+<body class="of">
+<a class="skip" href="#main" data-t="skip">Skip to content</a>
 
-<div class="util">
-  <div class="util-in">
-    <div class="lang" role="group" aria-labelledby="langLbl">
-      <span class="lang-k" id="langLbl" data-i18n="langLabel">表示言語</span>
-      <button type="button" data-lang="ja" lang="ja" aria-pressed="true">日本語</button>
-      <button type="button" data-lang="en" lang="en" aria-pressed="false">English</button>
-      <button type="button" data-lang="zh-CN" lang="zh-CN" aria-pressed="false">简体中文</button>
-    </div>
-  </div>
-</div>
+<nav class="util" aria-label="Language"><div class="util-in"><div class="lang" role="group" aria-label="Language">
+  <span class="lang-k" aria-hidden="true">LANG</span>
+  <button type="button" data-lang="en" lang="en" aria-pressed="true">English</button>
+  <button type="button" data-lang="ja" lang="ja" aria-pressed="false">日本語</button>
+  <button type="button" data-lang="zh-CN" lang="zh-CN" aria-pressed="false">简体中文</button>
+</div></div></nav>
 
-<header class="hdr" id="hdr">
-  <div class="hdr-in">
-    <a class="brand" href="#/" aria-label="KenzyaKato ホーム" data-i18n-aria="homeAria">
-      <span class="brand-mark" aria-hidden="true"></span>
-      <span class="brand-txt"><b>KENZYAKATO</b><small lang="ja">犬者カト</small></span>
-    </a>
-    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="gnav" aria-label="メニュー" data-i18n-aria="menuAria">
-      <span class="menu-ico" aria-hidden="true"></span><span class="menu-lbl" aria-hidden="true">MENU</span>
-    </button>
-    <nav class="gnav" id="gnav" aria-label="メイン" data-i18n-aria="navAria">
-      <ul>
-        <li><a href="#/" data-nav="home"><i>00</i><span data-i18n="navHome">ホーム</span></a></li>
-        <li><a href="#/tech" data-nav="tech"><i>01</i><span data-i18n="navTech">技術ケース</span></a></li>
-        <li><a href="#/works" data-nav="works"><i>02</i><span data-i18n="navWorks">参加作品・制作実績</span></a></li>
-        <li><a href="#/about" data-nav="about"><i>03</i><span data-i18n="navAbout">プロフィール・連絡</span></a></li>
-        <li><a href="#/commission" data-nav="commission"><i>04</i><span data-i18n="navCommission">委託</span></a></li>
-        <li><a href="#/private" data-nav="private" class="nav-priv"><i>05</i><span data-i18n="navPrivate">非公開作品</span></a></li>
-      </ul>
-      <a class="nav-ch" href="https://www.youtube.com/@kenzyakato3680" target="_blank" rel="noopener"><span data-i18n="channel">個人チャンネル</span><span aria-hidden="true">↗</span></a>
-      <button class="motion-btn" id="motionBtn" type="button" aria-pressed="false" title="アニメーションを減らす">
-        <span class="mb-k">MOTION</span><span class="mb-v">標準</span>
-      </button>
-    </nav>
-  </div>
-</header>
-
-<main id="app" tabindex="-1"></main>
-
-<footer class="ftr">
-  <div class="ftr-in">
-    <div class="ftr-id"><b>KENZYAKATO</b><span id="ftrRole">犬者カト ／ Unity・VTuber 技術制作</span></div>
-    <ul class="ftr-links">
-      <li><a href="mailto:kenzyakato@gmail.com">Mail</a></li>
-      <li><a href="https://www.youtube.com/@kenzyakato3680" target="_blank" rel="noopener">YouTube ↗</a></li>
-      <li><a href="https://x.com/kenzyakato" target="_blank" rel="noopener">X ↗</a></li>
-      <li><a id="ftrTiktok" href="https://www.tiktok.com/@kenzyakato" target="_blank" rel="noopener noreferrer" aria-label="TikTok（@kenzyakato・新しいタブで開きます）">TikTok ↗</a></li>
-      <li><a href="https://hanzawanaoki.booth.pm/" target="_blank" rel="noopener">BOOTH ↗</a></li>
+<header class="hdr"><div class="hdr-in">
+  <a class="brand" href="#main"><span class="brand-mark" aria-hidden="true"></span><span class="brand-txt"><b>KENZYAKATO</b><small lang="ja">犬者禍斗</small></span></a>
+  <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="gnav"><span class="menu-ico" aria-hidden="true"></span>MENU</button>
+  <nav class="gnav" id="gnav" aria-label="Main">
+    <ul>
+      <li><a href="#videos"><i>01</i><span data-t="nVideos">Videos</span></a></li>
+      <li><a href="#about"><i>02</i><span data-t="nAbout">About</span></a></li>
+      <li><a href="#shop"><i>03</i><span data-t="nShop">Shop</span></a></li>
+      <li><a href="#fanart"><i>04</i><span data-t="nFan">Fan works</span></a></li>
+      <li><a href="#contact"><i>05</i><span data-t="nContact">Contact</span></a></li>
     </ul>
-    <p class="ftr-note" data-i18n="footNote">掲載映像の権利は各権利者に帰属します。</p>
-  </div>
-</footer>
+    <button class="motion-btn" id="motionBtn" type="button" aria-pressed="true"><span class="mb-k">GLITCH</span><span class="mb-v">ON</span></button>
+  </nav>
+</div></header>
 
-<script src="projects.js?v=23-first"></script>
-<script src="i18n.js?v=23-first"></script>
-<script src="vault.js?v=23-first"></script>
-<script src="gate.js?v=23-first"></script>
-<script src="app.js?v=23-first"></script>
+<main id="main" tabindex="-1">
+  <section class="hero of-hero">
+    <div class="scan" aria-hidden="true"></div>
+    <span class="hero-bgtxt" aria-hidden="true">KENZYAKATO</span>
+    <div class="wrap hero-grid">
+      <div>
+        <p class="boot"><span class="dot" aria-hidden="true"></span><span data-s>SIGNAL FOUND: 1 WEREWOLF, JAPAN</span><span class="caret" aria-hidden="true"></span></p>
+        <h1><span class="sr-only" id="h1sr"></span><span id="h1v" aria-hidden="true">Fluent in memes, not English.</span></h1>
+        <p class="hero-id"><b>KENZYAKATO</b><span data-t="role">犬者禍斗 / Werewolf VTuber</span></p>
+        <p class="hero-lead" data-t="lead">I make comedy videos, mostly inside VRChat.</p>
+        <div class="hero-cta">
+          <a class="btn" id="latestBtn" href="https://www.youtube.com/@kenzyakato3680" target="_blank" rel="noopener" data-t="watch">Watch the latest video</a>
+          <a class="btn ghost" href="#about" data-t="hAbout">About Kato</a>
+        </div>
+        <a class="hero-ch" href="https://www.youtube.com/@kenzyakato3680?sub_confirmation=1" target="_blank" rel="noopener"><span class="yt" aria-hidden="true"></span><span><span data-t="sub">Subscribe</span><small>@kenzyakato3680</small></span></a>
+      </div>
+      <div class="ava">
+        <div class="ava-box"><div class="ava-frame"><canvas id="key" role="img" data-alt="heroAlt"></canvas><noscript><img src="official/key.webp" alt="Kato smirking" style="width:100%"></noscript><span class="ava-lbl" aria-hidden="true">ID // KZK-01</span></div><span class="ava-tick t1" aria-hidden="true"></span><span class="ava-tick t2" aria-hidden="true"></span></div>
+        <dl class="ava-meta"><dt>HANDLE</dt><dd>@kenzyakato</dd><dt>LANG</dt><dd>中文 / 日本語 / English</dd></dl>
+      </div>
+    </div>
+  </section>
+  <canvas class="bend" aria-hidden="true"></canvas>
+
+  <section class="sec showcase" id="videos">
+    <div class="scan" aria-hidden="true"></div>
+    <div class="wrap" style="position:relative;z-index:3">
+      <div class="sec-h"><div><p class="kicker" data-s>INTERCEPTED: BAD ENGLISH</p><h2 class="h2" data-t="hVideos">Latest videos</h2></div>
+        <a class="more" href="https://www.youtube.com/@kenzyakato3680/shorts" target="_blank" rel="noopener" data-t="allVideos">All videos on YouTube</a></div>
+      <ol class="shorts" id="shorts"></ol>
+      <a class="long" id="long" href="https://www.youtube.com/watch?v=F1DpZs3GZI4" target="_blank" rel="noopener"><div class="thumb art"><div class="t t-base"></div><div class="t t-r"></div><div class="t t-w"></div><span class="play" aria-hidden="true"></span></div><span><span class="kicker" data-t="longK">Start here</span><b lang="en">Come Watch My First Video (I'm Fluent in Memes, Not English)</b></span></a>
+    </div>
+  </section>
+
+  <section class="sec" id="about"><div class="wrap prof">
+    <div class="shots">
+      <figure class="side"><canvas id="model" role="img" data-alt="sideAlt"></canvas><span class="lock" aria-hidden="true"></span></figure>
+      <figure class="lg"><img src="official/logo.webp" width="1352" height="725" loading="lazy" alt="Kenzya Kato 犬者カト"></figure>
+      <span class="ava-tick t1" aria-hidden="true"></span><span class="ava-tick t2" aria-hidden="true"></span>
+    </div>
+    <div class="prof-t">
+      <p class="kicker" data-s>SUBJECT: DO NOT PET</p>
+      <h2 class="h2" data-t="hAbout">About Kato</h2>
+      <p class="prof-p" data-t="aboutP">I'm a werewolf from China. I moved to Japan to get away from English, and English was already there. Now I make my videos in it.</p>
+      <dl class="kv" id="tailRow"></dl>
+      <div class="deny" id="deny"><img src="official/chibi-love.webp" id="tailImg" width="520" height="523" alt=""><p id="tailMsg" role="status"></p></div>
+      <dl class="kv" id="facts"></dl>
+      <p class="credit" data-t="credit"></p>
+    </div>
+  </div></section>
+  <canvas class="bend" aria-hidden="true"></canvas>
+
+  <section class="sec" id="shop"><div class="wrap shop">
+    <div class="thumb" style="--img:url('hellbar.webp')"><img src="official/hellbar.webp" width="1280" height="720" loading="lazy" data-alt="shopAlt" alt=""></div>
+    <div><p class="kicker" data-s>SHOP</p><h2 class="h2 gl hb" lang="en" data-text="HELL BAR">HELL BAR</h2>
+      <p class="prof-p" data-t="shopP"></p><ul class="ticks" id="shopL"></ul>
+      <a class="btn" href="https://ko-fi.com/kenzyakato/shop" target="_blank" rel="noopener" data-t="buy">Get it on Ko-fi</a>
+      <p class="credit" data-t="shopF"></p></div>
+  </div></section>
+
+  <section class="sec" id="fanart"><div class="wrap">
+    <div class="ref"><div><p class="kicker" data-s>FAN WORKS</p><h2 class="h2" data-t="drawH">Making something with Kato?</h2><ul class="ticks" id="rules"></ul></div>
+      <a class="btn ghost" href="official/sheet.webp" target="_blank" data-t="sheet">Open the reference sheet</a>
+      <p class="credit sheet-c" data-t="sheetC">Design: きくらげ</p></div>
+  </div></section>
+
+  <section class="chan"><span class="chan-bg" aria-hidden="true">SUBSCRIBE</span><div class="chan-in">
+    <div><p class="kicker">YOUTUBE</p><h2 data-t="chanH">Come watch</h2><p class="hd">@kenzyakato3680</p></div>
+    <div><a class="btn" href="https://www.youtube.com/@kenzyakato3680?sub_confirmation=1" target="_blank" rel="noopener" data-t="sub">Subscribe</a>
+      <div class="chan-sub"><a href="https://x.com/kenzyakato" target="_blank" rel="noopener">X</a><a href="https://www.tiktok.com/@kenzyakato" target="_blank" rel="noopener">TikTok</a><a href="https://ko-fi.com/kenzyakato" target="_blank" rel="noopener">Ko-fi</a></div></div>
+  </div></section>
+
+  <section class="sec" id="contact"><div class="wrap">
+    <h2 class="h2" data-t="hContact">Contact</h2>
+    <p class="prof-p" data-t="work"></p>
+    <div class="contact"><div><a class="mail" href="mailto:kenzyakato@gmail.com">kenzyakato@gmail.com</a></div>
+      <a class="btn" href="portfolio/" data-t="biz">See my portfolio</a></div>
+  </div></section>
+</main>
+
+<footer class="ftr"><div class="ftr-in"><div class="ftr-id"><b>KENZYAKATO</b><span>© Kenzya Kato 犬者禍斗</span></div></div></footer>
+<script src="official/videos.js"></script>
+<script src="official/official.js?v=1"></script>
 </body>
 </html>

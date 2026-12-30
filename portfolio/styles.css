@@ -508,7 +508,7 @@ html[lang="en"] .tech-hero.research .h1{hyphens:manual}
 .com-list{margin:0;padding-left:0;list-style:none}
 .com-list li{margin:2px 0}
 .com-st{display:inline-flex;align-items:center;gap:10px}
-.com-dot{width:8px;height:8px;border-radius:50%;background:#3ddc84;flex:none}
+.com-dot{width:8px;height:8px;border-radius:50%;background:var(--red);flex:none}
 .com-sub{margin-top:8px;font-size:13px}
 .com-kv a:not(.mail){color:var(--text);border-bottom:1px solid var(--red)}
 
