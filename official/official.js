@@ -140,7 +140,9 @@ const cards = VD.shorts.map((v, i) => {
   load(["maxres", "hq"]); const ti = el("b", v.title); ti.lang = "en"; a.append(th, ti, row); li.append(a); return { li, tm, at: v.at };
 });
 $("#shorts").append(...cards.map(c => c.li)); if (!cards.length) $("#shorts").hidden = true;
-if (VD.shorts[0]) $("#latestBtn").href = "https://www.youtube.com/shorts/" + VD.shorts[0].id;
+/* If the list has not been refreshed for over 30 hours, send people to the Shorts tab, which is always current */
+const age = VD.shorts[0] ? (Date.now() - Date.parse(VD.shorts[0].at)) / 36e5 : Infinity;
+$("#latestBtn").href = age < 30 ? "https://www.youtube.com/shorts/" + VD.shorts[0].id : "https://www.youtube.com/@kenzyakato3680/shorts";
 const times = () => cards.forEach(c => { c.tm.textContent = ago(c.at); });
 { const im = new Image(), u = "https://i.ytimg.com/vi/F1DpZs3GZI4/maxresdefault.jpg", th = $("#long .thumb"); setImg(th, new URL("official/kato-smile.webp", location.href)); im.onload = () => { if (im.naturalWidth <= 120) return; th.classList.remove("art"); setImg(th, u); }; im.src = u; }
 

@@ -1,8 +1,9 @@
 name: Update latest Shorts
 on:
   schedule:
-    - cron: "7,37 * * * *"
-    - cron: "18,23,28 2 * * *" # right after the usual 11:15 JST upload
+    # GitHub drops or delays many scheduled runs, so ask often; a run with nothing new changes nothing
+    - cron: "4,14,24,34,44,54 * * * *"
+    - cron: "18,21,28,31 2 * * *" # right after the usual 11:15 JST upload
   workflow_dispatch:
 permissions:
   contents: write
