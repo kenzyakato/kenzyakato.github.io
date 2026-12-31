@@ -2,6 +2,11 @@
 window.KATO_VIDEOS = {
   "shorts": [
     {
+      "id": "nwcKiA9BVrs",
+      "title": "Who Stepped on My Tail?",
+      "at": "2026-12-31T02:15:02Z"
+    },
+    {
       "id": "UXoVi2wOIzU",
       "title": "I Sell Demon Vomit for $650",
       "at": "2026-12-30T02:15:22Z"
@@ -20,11 +25,6 @@ window.KATO_VIDEOS = {
       "id": "cvZAPNGZhyI",
       "title": "My Yandere GF Drinks With Other Guys?!",
       "at": "2026-12-27T02:16:05Z"
-    },
-    {
-      "id": "oEO21LSSpjg",
-      "title": "Santa Ran Me Over, So Guess Who's Delivering Gifts Now",
-      "at": "2026-12-26T02:16:09Z"
     }
   ]
 };
