@@ -2,6 +2,11 @@
 window.KATO_VIDEOS = {
   "shorts": [
     {
+      "id": "Y7zH0zgDACU",
+      "title": "My 2026 goals: 0/5",
+      "at": "2026-12-31T15:22:40Z"
+    },
+    {
       "id": "nwcKiA9BVrs",
       "title": "Who Stepped on My Tail?",
       "at": "2026-12-31T02:15:02Z"
@@ -20,11 +25,6 @@ window.KATO_VIDEOS = {
       "id": "x83PpXO0_vk",
       "title": "Who Taught You to Say FIREBALL Like That??",
       "at": "2026-12-28T02:15:02Z"
-    },
-    {
-      "id": "cvZAPNGZhyI",
-      "title": "My Yandere GF Drinks With Other Guys?!",
-      "at": "2026-12-27T02:16:05Z"
     }
   ]
 };
