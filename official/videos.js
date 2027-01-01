@@ -2,6 +2,11 @@
 window.KATO_VIDEOS = {
   "shorts": [
     {
+      "id": "HYCoLUbFc9M",
+      "title": "40+ videos later, my English is still 47%",
+      "at": "2027-01-01T02:15:36Z"
+    },
+    {
       "id": "Y7zH0zgDACU",
       "title": "My 2026 goals: 0/5",
       "at": "2026-12-31T15:22:40Z"
@@ -20,11 +25,6 @@ window.KATO_VIDEOS = {
       "id": "hagCBJTXJfs",
       "title": "Chinese is easy, right?",
       "at": "2026-12-29T02:15:38Z"
-    },
-    {
-      "id": "x83PpXO0_vk",
-      "title": "Who Taught You to Say FIREBALL Like That??",
-      "at": "2026-12-28T02:15:02Z"
     }
   ]
 };
