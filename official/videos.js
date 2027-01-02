@@ -2,6 +2,11 @@
 window.KATO_VIDEOS = {
   "shorts": [
     {
+      "id": "G4XuPiD1daE",
+      "title": "Wolf Boy Face Check",
+      "at": "2027-01-02T02:15:22Z"
+    },
+    {
       "id": "HYCoLUbFc9M",
       "title": "40+ videos later, my English is still 47%",
       "at": "2027-01-01T02:15:36Z"
@@ -20,11 +25,6 @@ window.KATO_VIDEOS = {
       "id": "UXoVi2wOIzU",
       "title": "I Sell Demon Vomit for $650",
       "at": "2026-12-30T02:15:22Z"
-    },
-    {
-      "id": "hagCBJTXJfs",
-      "title": "Chinese is easy, right?",
-      "at": "2026-12-29T02:15:38Z"
     }
   ]
 };
